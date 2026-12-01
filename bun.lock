@@ -5,7 +5,6 @@
     "": {
       "name": "tmpl-saas",
       "dependencies": {
-        "@alive-game/alive-tagger": "0.1.4",
         "@fontsource-variable/inter": "^5.2.8",
         "@hono/node-server": "^1.19.13",
         "@hookform/resolvers": "^3.10.0",
@@ -61,7 +60,7 @@
         "zustand": "^4.5.7",
       },
       "devDependencies": {
-        "@alive-game/alive-tagger": "0.1.4",
+        "@alivelabs/alive-tagger": "0.3.1",
         "@biomejs/biome": "^2.4.10",
         "@tailwindcss/vite": "^4.2.2",
         "@types/node": "^22.16.5",
@@ -75,7 +74,7 @@
     },
   },
   "packages": {
-    "@alive-game/alive-tagger": ["@alive-game/alive-tagger@0.1.4", "", { "peerDependencies": { "vite": ">=5.0.0" } }, "sha512-+rcbrlUFG8SAKoQSvvp+Bi/9gOCEI+KYUFUol8fV8UnrZ9laxFAAbHLd+DgKF7l1Wtv0HXPHrEz/Se9ENyB4cA=="],
+    "@alivelabs/alive-tagger": ["@alivelabs/alive-tagger@0.3.1", "", { "peerDependencies": { "react": ">=18.0.0", "vite": ">=5.0.0" } }, "sha512-IQxSy3O16MOjwd4PCYXoHkdiMo4iy1l2pPdtnKcwnwItGik/6OZIuMKV8b61cDAZ0vG/H0OonGcSEYrc+QlaSw=="],
 
     "@biomejs/biome": ["@biomejs/biome@2.5.14", "", { "optionalDependencies": { "@biomejs/cli-darwin-arm64": "2.5.14", "@biomejs/cli-darwin-x64": "2.5.14", "@biomejs/cli-linux-arm64": "2.5.14", "@biomejs/cli-linux-arm64-musl": "2.5.14", "@biomejs/cli-linux-x64": "2.5.14", "@biomejs/cli-linux-x64-musl": "2.5.14", "@biomejs/cli-win32-arm64": "2.5.14", "@biomejs/cli-win32-x64": "2.5.14" }, "bin": { "biome": "bin/biome" } }, "sha512-0FabLIjd4M/dm8VFI86RMaLLdgepzbdfiAL2R8cr7V81OYYrP1w7Z73KfAwPK5h9SrEBXTzNG2y+mBwPo9xRnw=="],
 

@@ -1,7 +1,7 @@
 import path from "node:path"
 import tailwindcss from "@tailwindcss/vite"
 import react from "@vitejs/plugin-react-swc"
-import { aliveTagger } from "@alive-game/alive-tagger"
+import { aliveTagger } from "@alivelabs/alive-tagger"
 import { defineConfig } from "vite"
 
 const PORT = Number(process.env.PORT) || 3346
